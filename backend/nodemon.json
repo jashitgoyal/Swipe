@@ -1,0 +1,5 @@
+{
+  "watch": ["src", "scripts", "sql"],
+  "ext": "js,json,sql",
+  "ignore": ["coverage"]
+}
