@@ -7,7 +7,7 @@ from embedder import embed_job_for_db
 
 load_dotenv(dotenv_path="../backend/.env")
 
-APIFY_API_TOKEN = "APIFY_API_TOKEN_ENV_VAR"
+APIFY_API_TOKEN = os.environ.get("APIFY_API_TOKEN", "")
 
 def run_linkedin_scraper():
     """
