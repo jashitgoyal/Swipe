@@ -32,6 +32,9 @@ build/
 temp/
 tmp/
 
+# Expo
+.expo/
+
 # Data pipeline
 data-pipeline/venv/
 data-pipeline/__pycache__/
